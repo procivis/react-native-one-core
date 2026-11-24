@@ -1,3 +1,7 @@
+require 'json'
+
+sdk = JSON.parse(File.read(File.join(__dir__, '..', '..', 'core-sdk.json')))['ios']
+
 # Resolve react_native_pods.rb with node to allow for hoisting
 require Pod::Executable.execute_command('node', ['-p',
   'require.resolve(
@@ -16,6 +20,8 @@ end
 
 target 'ExampleApp' do
   config = use_native_modules!
+
+  pod 'ProcivisOneCore', :git => 'git@gitlab.procivis.ch:procivis/one/one-core-ios.git', :tag => "v#{sdk['core']}"
 
   use_react_native!(
     :path => config[:reactNativePath],

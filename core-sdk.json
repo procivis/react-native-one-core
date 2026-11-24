@@ -10,7 +10,6 @@
     }
   },
   "ios": {
-    "url": "https://onesdk.blob.core.windows.net/core-sdk/143385/ios/deploy.zip",
-    "sha1": "7a464199f6535231c2b775ddbd648e3b3d002eb3"
+    "core": "1.143385.0"
   }
 }
