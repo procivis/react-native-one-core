@@ -1,3 +1,4 @@
+source 'git@gitlab.procivis.ch:procivis/podspecs.git'
 require 'json'
 
 sdk = JSON.parse(File.read(File.join(__dir__, '..', '..', 'core-sdk.json')))['ios']
@@ -20,8 +21,6 @@ end
 
 target 'ExampleApp' do
   config = use_native_modules!
-
-  pod 'ProcivisOneCore', :git => 'git@gitlab.procivis.ch:procivis/one/one-core-ios.git', :tag => "v#{sdk['core']}"
 
   use_react_native!(
     :path => config[:reactNativePath],

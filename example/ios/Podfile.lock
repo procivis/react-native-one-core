@@ -2464,7 +2464,6 @@ DEPENDENCIES:
   - fmt (from `../node_modules/react-native/third-party-podspecs/fmt.podspec`)
   - glog (from `../node_modules/react-native/third-party-podspecs/glog.podspec`)
   - hermes-engine (from `../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec`)
-  - "ProcivisOneCore (from `git@gitlab.procivis.ch:procivis/one/one-core-ios.git`, tag `v1.143385.0`)"
   - RCT-Folly (from `../node_modules/react-native/third-party-podspecs/RCT-Folly.podspec`)
   - RCTDeprecation (from `../node_modules/react-native/ReactApple/Libraries/RCTFoundation/RCTDeprecation`)
   - RCTRequired (from `../node_modules/react-native/Libraries/Required`)
@@ -2540,6 +2539,8 @@ DEPENDENCIES:
   - Yoga (from `../node_modules/react-native/ReactCommon/yoga`)
 
 SPEC REPOS:
+  "git@gitlab.procivis.ch:procivis/podspecs.git":
+    - ProcivisOneCore
   trunk:
     - SocketRocket
 
@@ -2559,9 +2560,6 @@ EXTERNAL SOURCES:
   hermes-engine:
     :podspec: "../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec"
     :tag: hermes-v0.14.0
-  ProcivisOneCore:
-    :git: "git@gitlab.procivis.ch:procivis/one/one-core-ios.git"
-    :tag: v1.143385.0
   RCT-Folly:
     :podspec: "../node_modules/react-native/third-party-podspecs/RCT-Folly.podspec"
   RCTDeprecation:
@@ -2705,11 +2703,6 @@ EXTERNAL SOURCES:
   Yoga:
     :path: "../node_modules/react-native/ReactCommon/yoga"
 
-CHECKOUT OPTIONS:
-  ProcivisOneCore:
-    :git: "git@gitlab.procivis.ch:procivis/one/one-core-ios.git"
-    :tag: v1.143385.0
-
 SPEC CHECKSUMS:
   boost: 7e761d76ca2ce687f7cc98e698152abd03a18f90
   DoubleConversion: cb417026b2400c8f53ae97020b2be961b59470cb
@@ -2718,7 +2711,7 @@ SPEC CHECKSUMS:
   fmt: a40bb5bd0294ea969aaaba240a927bd33d878cdd
   glog: 5683914934d5b6e4240e497e0f4a3b42d1854183
   hermes-engine: e8ce10e828d5f899c9b63f445faec04c44683eef
-  ProcivisOneCore: 3b333f89bd884d3bc1501305a2f59f4661095c29
+  ProcivisOneCore: adaaaa161bfe6f76687f0c520ecc2c0a5bb13292
   RCT-Folly: 59ec0ac1f2f39672a0c6e6cecdd39383b764646f
   RCTDeprecation: 2b70c6e3abe00396cefd8913efbf6a2db01a2b36
   RCTRequired: f3540eee8094231581d40c5c6d41b0f170237a81
@@ -2792,6 +2785,6 @@ SPEC CHECKSUMS:
   SocketRocket: d4aabe649be1e368d1318fdf28a022d714d65748
   Yoga: 6ca93c8c13f56baeec55eb608577619b17a4d64e
 
-PODFILE CHECKSUM: f540d562cefb6f5e7f1cbf5aab0cd72762fa363e
+PODFILE CHECKSUM: 7d2fdcfc40f302706e56e04ade6c8b21fc74c0a3
 
 COCOAPODS: 1.16.2
