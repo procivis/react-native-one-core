@@ -1,15 +1,15 @@
 {
   "android": {
     "debug": {
-      "url": "https://onesdk.blob.core.windows.net/core-sdk/143385/android/onecore-debug.aar",
-      "sha1": "3f6f820277c6eebd5fc07f87458769723a80e9db"
+      "url": "https://onesdk.blob.core.windows.net/core-sdk/145017/android/onecore-debug.aar",
+      "sha1": "690149532505222d07ef55cec39a5d5ab0bba05a"
     },
     "release": {
-      "url": "https://onesdk.blob.core.windows.net/core-sdk/143385/android/onecore-release.aar",
-      "sha1": "58fe1da7428a9efe70cdb340d1ae9ecdc5307ab7"
+      "url": "https://onesdk.blob.core.windows.net/core-sdk/145017/android/onecore-release.aar",
+      "sha1": "3edc3a35066a2d1379e77f66475da8028344f321"
     }
   },
   "ios": {
-    "core": "1.143385.0"
+    "core": "1.145017.0"
   }
 }
